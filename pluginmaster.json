@@ -1,0 +1,33 @@
+[
+  {
+    "Author": "Shmendalf",
+    "Name": "Eorzea Fish Alarm",
+    "InternalName": "EorzeaFishAlarm",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Strictly read-only companion for the Eorzea Fish Alarm Android app. Uses GatherBuddy-style Fishing Log tracking to auto-sync caught fish and lets you arm or cancel phone fish alarms over ntfy / UnifiedPush. Optionally reads upcoming fish windows via GatherBuddy IPC when installed.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Shmendalf/Fish-thing-dalamud",
+    "Tags": [
+      "fishing",
+      "alarm",
+      "bigfish",
+      "companion",
+      "mobile"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/icon.png",
+    "Punchline": "Sync your Fishing Log and control Eorzea Fish Alarm on Android.",
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1798328406",
+    "DownloadLinkInstall": "https://github.com/Shmendalf/Fish-thing-dalamud/releases/download/v1.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Shmendalf/Fish-thing-dalamud/releases/download/v1.0.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Shmendalf/Fish-thing-dalamud/releases/download/v1.0.0.0/latest.zip"
+  }
+]
