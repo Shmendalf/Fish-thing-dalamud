@@ -25,9 +25,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": "1798328406",
-    "DownloadLinkInstall": "https://github.com/Shmendalf/Fish-thing-dalamud/releases/download/v1.0.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Shmendalf/Fish-thing-dalamud/releases/download/v1.0.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Shmendalf/Fish-thing-dalamud/releases/download/v1.0.0.0/latest.zip"
+    "LastUpdate": "1798328503",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip"
   }
 ]
