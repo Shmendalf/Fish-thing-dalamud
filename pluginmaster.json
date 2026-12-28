@@ -1,16 +1,17 @@
 [
   {
     "Author": "Shmendalf",
-    "Name": "Eorzea Fish Alarm",
+    "Name": "GatherDroid Companion",
     "InternalName": "EorzeaFishAlarm",
-    "AssemblyVersion": "1.0.0.4",
-    "Description": "Strictly read-only companion for the Eorzea Fish Alarm Android app. Uses GatherBuddy-style Fishing Log tracking to auto-sync caught fish and lets you arm or cancel phone fish alarms over ntfy / UnifiedPush. Optionally reads upcoming fish windows via GatherBuddy IPC when installed.",
+    "AssemblyVersion": "1.1.0.0",
+    "Description": "Strictly read-only companion for the GatherDroid Android app. Tracks your Fishing Log, Gathering Log, and base GatherBuddy configs (filters, alarm groups, window presets) to keep your phone synced while playing with zero SE server packets, zero hooks, zero memory writes, and zero automation.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Shmendalf/Fish-thing-dalamud",
     "Tags": [
+      "gathering",
       "fishing",
+      "gatherbuddy",
       "alarm",
-      "bigfish",
       "companion",
       "mobile"
     ],
@@ -20,12 +21,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/icon.png",
-    "Punchline": "Sync your Fishing Log and control Eorzea Fish Alarm on Android.",
+    "Punchline": "Sync Fishing/Gathering Logs and GatherBuddy state with GatherDroid on Android.",
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": "1798393928",
+    "LastUpdate": "1798487677",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip"
