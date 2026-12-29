@@ -3,8 +3,8 @@
     "Author": "Shmendalf",
     "Name": "GatherDroid Companion",
     "InternalName": "EorzeaFishAlarm",
-    "AssemblyVersion": "1.3.0.0",
-    "Description": "Companion for the GatherDroid Android app. Performs read-only Fishing/Gathering Log sync and supports opt-in, user-confirmed official GatherBuddy commands (/gather, /gatherfish) triggered from the phone, with zero SE server packets, zero hooks, zero memory writes, zero Win32 P/Invoke, and zero automation.",
+    "AssemblyVersion": "1.4.0.0",
+    "Description": "Companion for the GatherDroid Android app. Performs end-to-end AES-256-GCM encrypted read-only Fishing/Gathering Log sync and optional opt-in remote GatherBuddy commands (/gather, /gatherfish), with zero raw SE packets, zero hooks, zero memory writes, zero Win32 P/Invoke, and zero automation.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Shmendalf/Fish-thing-dalamud",
     "Tags": [
@@ -26,7 +26,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": "1798500483",
+    "LastUpdate": "1798503450",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip"
