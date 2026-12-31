@@ -3,7 +3,7 @@
     "Author": "Shmendalf",
     "Name": "GatherDroid Companion",
     "InternalName": "EorzeaFishAlarm",
-    "AssemblyVersion": "1.6.4.0",
+    "AssemblyVersion": "1.6.5.0",
     "Description": "Companion for the GatherDroid Android app with a 5-tab Aetheryte Crystal UI (Upcoming with tracked-only mode and calm 2-phase bars, sortable Gather catalog with live offline fish/node timers and Ocean Fish filtering, Fishing Guide with 2,600+ fish bait/mooch chains, inline ET/weather/Lure/MultiHook conditions, [GB Info] tooltip, learned bite times & multi-fish Live Bite Timer with manual bait swap, offline Weather Matrix, and Alarms & Sync), alarm-window Mini-HUD overlay, end-to-end AES-256-GCM encrypted read-only Fishing/Gathering Log sync, manual user-clicked bait equip, and optional opt-in GatherBuddy commands (/gather, /gatherfish), with zero raw SE packets, zero hooks, zero memory writes, zero Win32 P/Invoke, and zero automation.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Shmendalf/Fish-thing-dalamud",
@@ -26,7 +26,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": "1798745154",
+    "LastUpdate": "1798749862",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Shmendalf/Fish-thing-dalamud/main/plugins/EorzeaFishAlarm/latest.zip"
